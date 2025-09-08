@@ -86,9 +86,9 @@ test:
 production:
   primary: &primary_production
     <<: *default
+    username: <%= ENV["POSTGRES_USER"] %>
+    password: <%= ENV["POSTGRES_PASSWORD"] %>
     database: hbt_race_map_production
-    username: hbt_race_map
-    password: <%= ENV["HBT_RACE_MAP_DATABASE_PASSWORD"] %>
   cache:
     <<: *primary_production
     database: hbt_race_map_production_cache
