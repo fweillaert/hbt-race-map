@@ -1,0 +1,4 @@
+CREATE DATABASE hbt_race_map_production;
+CREATE DATABASE hbt_race_map_production_cache;
+CREATE DATABASE hbt_race_map_production_queue;
+CREATE DATABASE hbt_race_map_production_cable;
